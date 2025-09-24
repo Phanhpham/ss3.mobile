@@ -1,24 +1,28 @@
-import { DarkTheme, DefaultTheme, ThemeProvider } from '@react-navigation/native';
-import { Stack } from 'expo-router';
-import { StatusBar } from 'expo-status-bar';
-import 'react-native-reanimated';
-
-import { useColorScheme } from '@/hooks/use-color-scheme';
-
-export const unstable_settings = {
-  anchor: '(tabs)',
-};
-
+import { ScrollView } from "react-native";
+import { Text } from "react-native";
+import B1 from "./B1";
+import B2 from "./B2";
+import B3 from "./B3";
+import B4 from "./B4";
+import B5 from "./B5";
+import B6 from "./B6";
 export default function RootLayout() {
-  const colorScheme = useColorScheme();
-
   return (
-    <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <Stack>
-        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-        <Stack.Screen name="modal" options={{ presentation: 'modal', title: 'Modal' }} />
-      </Stack>
-      <StatusBar style="auto" />
-    </ThemeProvider>
+    <>
+     <ScrollView>
+      <Text>Bài 1</Text>
+      <B1 />
+      <Text>Bài 2</Text>
+      <B2 />
+      <Text>Bài 3</Text>
+      <B3 />
+      <Text>Bài 4</Text>
+      <B4 />
+      <Text>Bài 5+6 </Text>
+      <B5/>
+      <B6/>
+      </ScrollView>
+    </>
+   
   );
 }
