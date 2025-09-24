@@ -6,6 +6,7 @@ import B3 from "./B3";
 import B4 from "./B4";
 import B5 from "./B5";
 import B6 from "./B6";
+import B8 from "./B8";
 export default function RootLayout() {
   return (
     <>
@@ -21,6 +22,7 @@ export default function RootLayout() {
       <Text>Bài 5+6 </Text>
       <B5/>
       <B6/>
+      <B8/>
       </ScrollView>
     </>
    
